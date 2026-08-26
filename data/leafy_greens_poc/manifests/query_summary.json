@@ -1,0 +1,25 @@
+{
+  "characteristic_name": "Escherichia coli",
+  "created_at_utc": "2026-08-26T17:34:12+00:00",
+  "end_date": "2026-08-26",
+  "extractor_version": "1.1.1",
+  "number_of_requests": 204,
+  "providers": [
+    "NWIS",
+    "STORET"
+  ],
+  "requests_by_type": {
+    "usgs_samples.count": 68,
+    "wqp_wqx3.result": 68,
+    "wqp_wqx3.station": 68
+  },
+  "sample_media": "Water",
+  "start_date": "2010-01-01",
+  "states": [
+    "AZ",
+    "CA",
+    "CO",
+    "TX"
+  ],
+  "synthetic_demo": false
+}

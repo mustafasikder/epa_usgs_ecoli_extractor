@@ -1,0 +1,5 @@
+provider,query_state,unit_raw,unit_normalization_status,enumeration_basis,measurement_class,n_results
+NWIS,CA,MPN/100 mL,converted_or_already_per_100ml,MPN,linear_count_per_100ml,2
+NWIS,CA,CFU/100 mL,converted_or_already_per_100ml,CFU,linear_count_per_100ml,1
+NWIS,CA,MPN/100 mL,missing_value,unknown,presence_absence_or_censored,1
+STORET,CA,CFU/100 mL,converted_or_already_per_100ml,CFU,linear_count_per_100ml,1

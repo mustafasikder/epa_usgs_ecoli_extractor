@@ -1,0 +1,5 @@
+provider,query_state,detection_limit_type,detection_limit_unit,detection_limit_normalization_status,n_detection_limits,n_results
+NWIS,CA,Reporting limit,MPN/100 mL,converted_or_already_per_100ml,1,2
+NWIS,CA,Lower quantitation limit,MPN/100 mL,converted_or_already_per_100ml,2,1
+NWIS,CA,Method detection limit,CFU/100 mL,converted_or_already_per_100ml,1,1
+STORET,CA,Method detection limit,CFU/100 mL,converted_or_already_per_100ml,1,1

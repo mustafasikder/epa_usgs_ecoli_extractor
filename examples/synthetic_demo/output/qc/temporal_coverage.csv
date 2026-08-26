@@ -1,0 +1,3 @@
+query_state,provider,sample_year,n_results,n_sites,n_site_days,n_detected_results,n_primary_results,n_primary_detected_results
+CA,NWIS,2020,4,3,4,2,2,1
+CA,STORET,2020,1,1,1,1,1,1

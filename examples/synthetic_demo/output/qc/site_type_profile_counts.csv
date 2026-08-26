@@ -1,0 +1,5 @@
+provider,query_state,waterbody_class,site_type,is_surface_water_candidate,is_agricultural_water_candidate,n_results,n_sites,n_primary_results
+NWIS,CA,surface_inland,Stream,1,1,2,1,2
+NWIS,CA,surface_inland,Stream,1,0,1,1,0
+NWIS,CA,wastewater,Facility,0,0,1,1,0
+STORET,CA,surface_inland,Canal,1,1,1,1,1

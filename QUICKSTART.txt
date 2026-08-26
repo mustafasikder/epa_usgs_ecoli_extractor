@@ -1,0 +1,54 @@
+EPA/USGS E. coli extractor - minimal workflow
+==============================================
+
+Requirements: Python 3.10+ and internet access.
+No pip installation is required.
+
+This delivery contains query plans and a synthetic demonstration, not live
+EPA/USGS rows. The commands below download live data from the official APIs.
+
+1. Test the included parser and aggregation logic:
+
+   python wqp_ecoli.py self-test
+
+2. Inspect the California query plan:
+
+   python wqp_ecoli.py plan --config configs/california_smoke_test.json
+
+3. Download and build the California test extract:
+
+   python wqp_ecoli.py all --config configs/california_smoke_test.json
+
+4. Run the four-state proof of concept after reviewing the California QC:
+
+   python wqp_ecoli.py all --config configs/leafy_greens_poc.json
+
+5. Check/retry failed chunks:
+
+   python wqp_ecoli.py status --config configs/leafy_greens_poc.json
+   python wqp_ecoli.py retry --config configs/leafy_greens_poc.json
+   python wqp_ecoli.py build --config configs/leafy_greens_poc.json
+
+Recommended ML table:
+
+   data/leafy_greens_poc/clean/ecoli_site_day_labels.csv
+
+Recommended conservative filter/target:
+
+   include_primary_detection == 1
+   target = primary_label_detected
+
+Important:
+- Coordinates are monitoring-site coordinates, not farm/sample coordinates.
+- Water results are exposure indicators, not crop contamination labels.
+- Unsampled locations are not negatives.
+- The synthetic example contains no real EPA/USGS observations.
+
+6. Create a conservative ML-ready site-day subset after a live build:
+
+   python examples/prepare_site_day_ml.py \
+     --input data/leafy_greens_poc/clean/ecoli_site_day_labels.csv \
+     --output data/leafy_greens_poc/clean/ecoli_site_day_ml.csv
+
+The helper does not create synthetic negatives. It retains observed eligible
+site-day detections and nondetections only.

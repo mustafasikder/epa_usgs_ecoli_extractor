@@ -1,0 +1,20 @@
+{
+  "output_dir": "../data/us_national_2010_present",
+  "start_date": "2010-01-01",
+  "end_date": "2026-08-26",
+  "states": ["ALL"],
+  "characteristic_name": "Escherichia coli",
+  "sample_media": "Water",
+  "providers": ["NWIS", "STORET"],
+  "data_profile": "fullPhysChem",
+  "chunk_years": 1,
+  "download_station_metadata": true,
+  "verify_usgs_counts": true,
+  "download_usgs_direct_results": false,
+  "timeout_seconds": 300,
+  "max_retries": 5,
+  "backoff_initial_seconds": 2.0,
+  "sleep_between_requests_seconds": 0.6,
+  "overwrite": false,
+  "usgs_api_key_environment_variables": ["USGS_API_KEY", "API_USGS_PAT"]
+}

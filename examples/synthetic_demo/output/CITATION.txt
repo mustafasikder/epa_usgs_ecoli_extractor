@@ -1,0 +1,5 @@
+SYNTHETIC DEMONSTRATION - NOT ENVIRONMENTAL DATA
+=================================================
+
+These rows were generated from tests/fixtures/wqx3_sample.csv solely to test the extractor.
+Do not cite them as EPA, USGS, WQP, or real environmental observations.

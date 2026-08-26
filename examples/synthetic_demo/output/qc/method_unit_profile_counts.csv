@@ -1,0 +1,6 @@
+provider,query_state,method_family,enumeration_basis,unit_raw,result_detection_condition,label_detected,include_primary_detection,include_primary_quantitative,n_results
+NWIS,CA,enzyme_substrate_mpn,MPN,MPN/100 mL,,1,1,1,1
+NWIS,CA,enzyme_substrate_mpn,unknown,MPN/100 mL,Not Detected,0,1,0,1
+NWIS,CA,membrane_filtration_cfu,CFU,CFU/100 mL,Not Detected,0,0,0,1
+NWIS,CA,mpn_other,MPN,MPN/100 mL,,1,0,0,1
+STORET,CA,membrane_filtration_cfu,CFU,CFU/100 mL,,1,1,1,1

@@ -1,0 +1,20 @@
+{
+  "output_dir": "output",
+  "start_date": "2020-01-01",
+  "end_date": "2020-12-31",
+  "states": [
+    "CA"
+  ],
+  "characteristic_name": "Escherichia coli",
+  "sample_media": "Water",
+  "providers": [
+    "NWIS",
+    "STORET"
+  ],
+  "data_profile": "fullPhysChem",
+  "chunk_years": 1,
+  "download_station_metadata": false,
+  "verify_usgs_counts": false,
+  "download_usgs_direct_results": false,
+  "synthetic_demo": true
+}
