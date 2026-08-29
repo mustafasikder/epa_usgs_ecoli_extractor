@@ -1,6 +1,10 @@
 {
   "characteristic_name": "Escherichia coli",
+<<<<<<< HEAD
+  "created_at_utc": "2026-08-26T19:44:35+00:00",
+=======
   "created_at_utc": "2026-08-26T17:34:12+00:00",
+>>>>>>> 9ad5c79d25354149c0bc63a5cb4a00ecebe403a9
   "end_date": "2026-08-26",
   "extractor_version": "1.1.1",
   "number_of_requests": 204,

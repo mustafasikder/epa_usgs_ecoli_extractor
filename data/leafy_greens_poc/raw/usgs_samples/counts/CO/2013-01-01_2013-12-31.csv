@@ -1,0 +1,2 @@
+recordCount,recordType,inputParameters
+464,result,"{'stateFips': ['US:08'], 'activityMediaName': ['Water'], 'characteristicName': ['Escherichia coli'], 'activityStartDateLower': '2013-01-01', 'activityStartDateUpper': '2013-12-31'}"

@@ -1,0 +1,541 @@
+{
+  "additional_qc_table_rows": {
+    "detection_limit_profiles": 102,
+    "exclusion_reasons": 9,
+    "method_unit_profiles": 251,
+    "site_type_profiles": 143,
+    "temporal_coverage": 134,
+    "unit_status_profiles": 68,
+    "unknown_method_examples": 34
+  },
+  "clean_table_rows": {
+    "activities": 215386,
+    "results": 235549,
+    "site_days": 205663,
+    "sites": 6733
+  },
+  "extractor_version": "1.1.1",
+  "generated_at_utc": "2026-08-26T20:22:32+00:00",
+  "manifest": {
+    "requests_failed": 0,
+    "requests_successful": 204,
+    "requests_total": 204,
+    "result_files_successful": 68
+  },
+  "processing": {
+    "duplicates_collapsed": 0,
+    "files": 68,
+    "raw_rows": 235549,
+    "unique_results": 235549
+  },
+  "result_counts": {
+    "agricultural_water_candidates": 1598,
+    "agricultural_water_candidates_pct": 0.6784,
+    "detected_results": 226747,
+    "detected_results_pct": 96.2632,
+    "determinate_detection_labels": 234372,
+    "determinate_detection_labels_pct": 99.5003,
+    "duplicate_or_replicate_samples": 3318,
+    "duplicate_or_replicate_samples_pct": 1.4086,
+    "invalid_or_rejected_results": 0,
+    "invalid_or_rejected_results_pct": 0.0,
+    "label_conflicts": 0,
+    "label_conflicts_pct": 0.0,
+    "linear_count_per_100ml": 188485,
+    "linear_count_per_100ml_pct": 80.0194,
+    "nondetect_results": 7625,
+    "nondetect_results_pct": 3.2371,
+    "primary_detection_results": 81612,
+    "primary_detection_results_pct": 34.6476,
+    "primary_quantitative_results": 43617,
+    "primary_quantitative_results_pct": 18.5172,
+    "quality_control_samples": 4019,
+    "quality_control_samples_pct": 1.7062,
+    "sample_time_present": 174489,
+    "sample_time_present_pct": 74.0776,
+    "statistical_summaries": 11857,
+    "statistical_summaries_pct": 5.0338,
+    "surface_water_candidates": 95688,
+    "surface_water_candidates_pct": 40.6234,
+    "unique_results": 235549,
+    "valid_coordinates": 235548,
+    "valid_coordinates_pct": 99.9996,
+    "valid_dates": 235549,
+    "valid_dates_pct": 100.0,
+    "value_conflicts": 0,
+    "value_conflicts_pct": 0.0
+  },
+  "schema_inventory": {
+    "files_inventoried": 136,
+    "header_columns": 16116,
+    "mapped_header_columns": 4352,
+    "unmapped_header_columns": 11764
+  },
+  "station_metadata_enriched_result_rows": 0,
+  "top_values": {
+    "detection_conditions": [
+      {
+        "n": 227502,
+        "value": "<missing>"
+      },
+      {
+        "n": 4563,
+        "value": "Not Detected"
+      },
+      {
+        "n": 1765,
+        "value": "Present Below Quantification Limit"
+      },
+      {
+        "n": 1511,
+        "value": "Present Above Quantification Limit"
+      },
+      {
+        "n": 118,
+        "value": "Not Reported"
+      },
+      {
+        "n": 71,
+        "value": "Detected Not Quantified"
+      },
+      {
+        "n": 17,
+        "value": "Below Detection Limit"
+      },
+      {
+        "n": 2,
+        "value": "Below Method Detection Limit"
+      }
+    ],
+    "enumeration_bases": [
+      {
+        "n": 172937,
+        "value": "MPN"
+      },
+      {
+        "n": 40208,
+        "value": "unknown"
+      },
+      {
+        "n": 18604,
+        "value": "CFU"
+      },
+      {
+        "n": 3800,
+        "value": "count"
+      }
+    ],
+    "exclusion_reasons": [
+      {
+        "n": 131478,
+        "value": "not_inland_surface_water_candidate"
+      },
+      {
+        "n": 43357,
+        "value": ""
+      },
+      {
+        "n": 38072,
+        "value": "no_linear_count_per_100ml"
+      },
+      {
+        "n": 8356,
+        "value": "statistical_summary_not_individual_sample"
+      },
+      {
+        "n": 6226,
+        "value": "not_inland_surface_water_candidate;no_linear_count_per_100ml"
+      },
+      {
+        "n": 1765,
+        "value": "quality_control_sample;duplicate_or_replicate_sample"
+      },
+      {
+        "n": 1200,
+        "value": "statistical_summary_not_individual_sample;no_linear_count_per_100ml"
+      },
+      {
+        "n": 972,
+        "value": "not_inland_surface_water_candidate;statistical_summary_not_individual_sample"
+      },
+      {
+        "n": 693,
+        "value": "not_inland_surface_water_candidate;indeterminate_detection_label"
+      },
+      {
+        "n": 651,
+        "value": "quality_control_sample;duplicate_or_replicate_sample;statistical_summary_not_individual_sample"
+      },
+      {
+        "n": 587,
+        "value": "quality_control_sample;no_linear_count_per_100ml"
+      },
+      {
+        "n": 308,
+        "value": "duplicate_or_replicate_sample"
+      },
+      {
+        "n": 260,
+        "value": "indeterminate_detection_label"
+      },
+      {
+        "n": 154,
+        "value": "quality_control_sample"
+      },
+      {
+        "n": 143,
+        "value": "quality_control_sample;statistical_summary_not_individual_sample;no_linear_count_per_100ml"
+      },
+      {
+        "n": 141,
+        "value": "quality_control_sample;duplicate_or_replicate_sample;no_linear_count_per_100ml"
+      },
+      {
+        "n": 137,
+        "value": "indeterminate_detection_label;no_linear_count_per_100ml"
+      },
+      {
+        "n": 136,
+        "value": "right_censored_quantitative_value"
+      },
+      {
+        "n": 126,
+        "value": "quality_control_sample;duplicate_or_replicate_sample;statistical_summary_not_individual_sample;no_linear_count_per_100ml"
+      },
+      {
+        "n": 123,
+        "value": "quality_control_sample;statistical_summary_not_individual_sample"
+      },
+      {
+        "n": 84,
+        "value": "not_inland_surface_water_candidate;statistical_summary_not_individual_sample;no_linear_count_per_100ml"
+      },
+      {
+        "n": 80,
+        "value": "not_inland_surface_water_candidate;quality_control_sample;duplicate_or_replicate_sample;statistical_summary_not_individual_sample"
+      },
+      {
+        "n": 77,
+        "value": "not_inland_surface_water_candidate;quality_control_sample;duplicate_or_replicate_sample;no_linear_count_per_100ml"
+      },
+      {
+        "n": 63,
+        "value": "not_inland_surface_water_candidate;duplicate_or_replicate_sample"
+      },
+      {
+        "n": 59,
+        "value": "not_inland_surface_water_candidate;quality_control_sample;no_linear_count_per_100ml"
+      }
+    ],
+    "label_rules": [
+      {
+        "n": 223374,
+        "value": "positive_numeric_measure"
+      },
+      {
+        "n": 5767,
+        "value": "explicit_nondetect_text"
+      },
+      {
+        "n": 3373,
+        "value": "explicit_detect_text"
+      },
+      {
+        "n": 1532,
+        "value": "zero_numeric_measure"
+      },
+      {
+        "n": 1177,
+        "value": "indeterminate"
+      },
+      {
+        "n": 326,
+        "value": "left_censored_numeric"
+      }
+    ],
+    "methods": [
+      {
+        "n": 166199,
+        "value": "mpn_other"
+      },
+      {
+        "n": 53610,
+        "value": "unknown"
+      },
+      {
+        "n": 11585,
+        "value": "enzyme_substrate_mpn"
+      },
+      {
+        "n": 4155,
+        "value": "membrane_filtration_cfu"
+      }
+    ],
+    "providers": [
+      {
+        "n": 219035,
+        "value": "STORET"
+      },
+      {
+        "n": 16514,
+        "value": "NWIS"
+      }
+    ],
+    "result_statuses": [
+      {
+        "n": 217354,
+        "value": "Final"
+      },
+      {
+        "n": 16838,
+        "value": "Accepted"
+      },
+      {
+        "n": 1347,
+        "value": "Provisional"
+      },
+      {
+        "n": 10,
+        "value": "Validated"
+      }
+    ],
+    "site_types": [
+      {
+        "n": 104268,
+        "value": "BEACH Program Site-Ocean"
+      },
+      {
+        "n": 64249,
+        "value": "River/Stream"
+      },
+      {
+        "n": 29490,
+        "value": "Ocean"
+      },
+      {
+        "n": 13505,
+        "value": "Stream"
+      },
+      {
+        "n": 9683,
+        "value": "Reservoir"
+      },
+      {
+        "n": 2694,
+        "value": "Other-Surface Water"
+      },
+      {
+        "n": 2674,
+        "value": "River/Stream Perennial"
+      },
+      {
+        "n": 2380,
+        "value": "Lake"
+      },
+      {
+        "n": 1849,
+        "value": "Well"
+      },
+      {
+        "n": 931,
+        "value": "Spring"
+      },
+      {
+        "n": 785,
+        "value": "Outfall"
+      },
+      {
+        "n": 647,
+        "value": "Facility Municipal Sewage (POTW)"
+      },
+      {
+        "n": 328,
+        "value": "Canal Irrigation"
+      },
+      {
+        "n": 285,
+        "value": "Estuary"
+      },
+      {
+        "n": 194,
+        "value": "Other-Ground Water"
+      },
+      {
+        "n": 191,
+        "value": "River/Stream Intermittent"
+      },
+      {
+        "n": 158,
+        "value": "Canal Drainage"
+      },
+      {
+        "n": 141,
+        "value": "Coastal"
+      },
+      {
+        "n": 130,
+        "value": "Lake, Reservoir, Impoundment"
+      },
+      {
+        "n": 129,
+        "value": "Wetland Palustrine-Shrub-Scrub"
+      },
+      {
+        "n": 91,
+        "value": "Constructed Wetland"
+      },
+      {
+        "n": 85,
+        "value": "Channelized Stream"
+      },
+      {
+        "n": 80,
+        "value": "Tidal stream"
+      },
+      {
+        "n": 76,
+        "value": "Wetland Riverine-Emergent"
+      },
+      {
+        "n": 61,
+        "value": "Canal Transport"
+      }
+    ],
+    "source_systems": [
+      {
+        "n": 235549,
+        "value": "wqp_wqx3"
+      }
+    ],
+    "states": [
+      {
+        "n": 157434,
+        "value": "CA"
+      },
+      {
+        "n": 36067,
+        "value": "TX"
+      },
+      {
+        "n": 23391,
+        "value": "CO"
+      },
+      {
+        "n": 18657,
+        "value": "AZ"
+      }
+    ],
+    "temporal_precision": [
+      {
+        "n": 174489,
+        "value": "datetime"
+      },
+      {
+        "n": 61060,
+        "value": "date_only"
+      }
+    ],
+    "unit_normalization_status": [
+      {
+        "n": 188464,
+        "value": "converted_or_already_per_100ml"
+      },
+      {
+        "n": 38600,
+        "value": "incompatible_or_unrecognized_unit"
+      },
+      {
+        "n": 8464,
+        "value": "missing_value"
+      },
+      {
+        "n": 17,
+        "value": "converted_from_per_liter"
+      },
+      {
+        "n": 4,
+        "value": "converted_from_per_ml"
+      }
+    ],
+    "units": [
+      {
+        "n": 168790,
+        "value": "MPN/100mL"
+      },
+      {
+        "n": 19195,
+        "value": "cfu/100mL"
+      },
+      {
+        "n": 18928,
+        "value": "<missing>"
+      },
+      {
+        "n": 17568,
+        "value": "hours"
+      },
+      {
+        "n": 6956,
+        "value": "MPN"
+      },
+      {
+        "n": 4003,
+        "value": "#/100mL"
+      },
+      {
+        "n": 50,
+        "value": "mg/L"
+      },
+      {
+        "n": 39,
+        "value": "#/100L"
+      },
+      {
+        "n": 12,
+        "value": "CFU"
+      },
+      {
+        "n": 6,
+        "value": "cfu/mL"
+      },
+      {
+        "n": 1,
+        "value": "MPN/L"
+      },
+      {
+        "n": 1,
+        "value": "cfs"
+      }
+    ],
+    "waterbody_classes": [
+      {
+        "n": 134905,
+        "value": "coastal_or_recreational"
+      },
+      {
+        "n": 94873,
+        "value": "surface_inland"
+      },
+      {
+        "n": 2429,
+        "value": "wastewater"
+      },
+      {
+        "n": 2091,
+        "value": "groundwater"
+      },
+      {
+        "n": 815,
+        "value": "spring"
+      },
+      {
+        "n": 376,
+        "value": "unknown"
+      },
+      {
+        "n": 60,
+        "value": "drinking_water"
+      }
+    ]
+  }
+}

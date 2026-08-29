@@ -1,0 +1,144 @@
+provider,query_state,waterbody_class,site_type,is_surface_water_candidate,is_agricultural_water_candidate,n_results,n_sites,n_primary_results
+STORET,CA,coastal_or_recreational,BEACH Program Site-Ocean,0,0,104268,439,0
+STORET,CA,coastal_or_recreational,Ocean,0,0,29486,270,0
+STORET,TX,surface_inland,River/Stream,1,0,23918,516,23054
+STORET,CA,surface_inland,River/Stream,1,0,14219,461,7106
+STORET,AZ,surface_inland,River/Stream,1,0,13087,1242,10808
+STORET,CO,surface_inland,River/Stream,1,0,11429,690,9433
+STORET,TX,surface_inland,Reservoir,1,0,9253,192,9253
+NWIS,CO,surface_inland,Stream,1,0,9187,169,9178
+NWIS,AZ,surface_inland,Stream,1,0,2682,151,2677
+STORET,CA,surface_inland,Other-Surface Water,1,0,2384,58,2155
+STORET,CA,surface_inland,River/Stream Perennial,1,0,1887,129,1327
+NWIS,TX,surface_inland,Stream,1,0,1459,34,1458
+NWIS,CA,groundwater,Well,0,0,1262,1063,0
+STORET,AZ,surface_inland,Lake,1,0,1174,154,1018
+NWIS,CO,wastewater,Outfall,0,0,726,28,0
+STORET,CO,wastewater,Facility Municipal Sewage (POTW),0,0,647,11,0
+STORET,TX,surface_inland,Lake,1,0,515,54,495
+STORET,CA,spring,Spring,1,0,506,16,301
+STORET,AZ,surface_inland,River/Stream Perennial,1,0,501,15,459
+STORET,CA,wastewater,River/Stream,0,0,496,6,0
+STORET,CO,surface_inland,River/Stream,1,1,456,6,411
+STORET,CO,surface_inland,Lake,1,0,301,35,285
+NWIS,TX,groundwater,Well,0,0,279,220,0
+STORET,CA,surface_inland,River/Stream,1,1,249,5,236
+STORET,CA,coastal_or_recreational,River/Stream,0,0,232,6,0
+STORET,CO,surface_inland,Canal Irrigation,1,1,206,7,169
+STORET,AZ,spring,Spring,1,0,202,46,98
+STORET,CA,groundwater,Other-Ground Water,0,0,194,19,0
+STORET,CA,surface_inland,River/Stream Intermittent,1,0,190,46,176
+STORET,CA,coastal_or_recreational,Estuary,0,0,171,1,0
+STORET,TX,coastal_or_recreational,Reservoir,0,0,161,3,0
+STORET,AZ,surface_inland,Other-Surface Water,1,0,160,31,155
+STORET,CA,wastewater,Lake,0,0,141,1,0
+STORET,CA,coastal_or_recreational,Other-Surface Water,0,0,139,3,0
+STORET,CA,surface_inland,Lake,1,0,139,35,119
+STORET,CA,unknown,Wetland Palustrine-Shrub-Scrub,0,0,129,3,0
+STORET,TX,surface_inland,Canal Irrigation,1,1,120,2,0
+STORET,AZ,surface_inland,Reservoir,1,0,119,4,105
+STORET,CA,surface_inland,Reservoir,1,0,119,5,97
+STORET,AZ,groundwater,Well,0,0,111,82,0
+STORET,CA,coastal_or_recreational,Lake,0,0,110,1,0
+NWIS,CA,coastal_or_recreational,Coastal,0,0,104,8,0
+STORET,TX,surface_inland,Canal Drainage,1,1,95,4,95
+STORET,AZ,unknown,Constructed Wetland,0,0,91,14,0
+NWIS,AZ,groundwater,Well,0,0,86,84,0
+NWIS,CA,surface_inland,Stream,1,0,85,11,85
+NWIS,TX,coastal_or_recreational,Tidal stream,0,0,80,1,0
+STORET,CA,unknown,Wetland Riverine-Emergent,0,0,76,4,0
+STORET,CA,surface_inland,Spring,1,0,73,10,68
+STORET,CA,surface_inland,River/Stream Perennial,1,1,66,5,66
+STORET,CA,groundwater,Well,0,0,64,32,0
+STORET,CO,spring,Spring,1,0,63,10,38
+STORET,AZ,surface_inland,Canal Drainage,1,1,60,1,40
+STORET,AZ,surface_inland,Canal Transport,1,1,60,7,34
+STORET,CA,surface_inland,Channelized Stream,1,0,60,4,60
+STORET,CO,surface_inland,River/Stream Perennial,1,0,60,5,60
+NWIS,TX,wastewater,Outfall,0,0,58,1,0
+NWIS,CO,surface_inland,"Lake, Reservoir, Impoundment",1,0,57,5,57
+STORET,CA,drinking_water,Facility Public Water Supply (PWS),0,0,54,15,0
+STORET,CA,wastewater,Estuary,0,0,49,2,0
+STORET,AZ,surface_inland,River/Stream,1,1,47,8,25
+STORET,CA,coastal_or_recreational,River/Stream Perennial,0,0,47,5,0
+NWIS,CA,wastewater,Estuary,0,0,45,6,0
+STORET,AZ,surface_inland,River/Stream Perennial,1,1,42,2,42
+NWIS,CO,surface_inland,Stream,1,1,40,1,40
+STORET,AZ,surface_inland,Spring,1,0,40,5,19
+NWIS,CA,coastal_or_recreational,"Lake, Reservoir, Impoundment",0,0,39,6,0
+STORET,TX,surface_inland,River/Stream,1,1,39,2,39
+NWIS,CA,wastewater,Coastal,0,0,37,1,0
+NWIS,CA,groundwater,Test hole not completed as a well,0,0,36,5,0
+NWIS,AZ,wastewater,Storm sewer,0,0,34,2,0
+STORET,CA,wastewater,River/Stream Perennial,0,0,33,1,0
+STORET,AZ,wastewater,River/Stream Perennial,0,0,31,1,0
+STORET,CO,surface_inland,Reservoir,1,0,31,7,23
+STORET,CO,wastewater,River/Stream,0,0,31,3,0
+NWIS,CO,groundwater,Well,0,0,30,29,0
+STORET,CA,wastewater,River/stream Effluent-Dominated,0,0,30,3,0
+STORET,CA,surface_inland,Wetland Undifferentiated,1,0,29,2,0
+NWIS,CA,spring,Spring,1,0,23,22,22
+STORET,CA,surface_inland,Channelized Stream,1,1,22,1,22
+NWIS,TX,surface_inland,Ditch,1,1,21,4,21
+STORET,CA,surface_inland,River/Stream Ephemeral,1,0,21,9,16
+NWIS,AZ,wastewater,Stream,0,0,20,3,0
+STORET,AZ,coastal_or_recreational,River/Stream,0,0,20,2,0
+STORET,CO,unknown,Leachate-SamplePoint,0,0,20,2,0
+STORET,TX,coastal_or_recreational,Estuary,0,0,20,11,0
+STORET,CA,surface_inland,"Pipe, Unspecified Source",1,0,19,1,0
+STORET,CO,groundwater,Well,0,0,17,13,0
+NWIS,CO,surface_inland,Ditch,1,1,16,2,16
+STORET,AZ,wastewater,River/Stream,0,0,16,1,0
+STORET,CA,unknown,Land Runoff,0,0,16,2,0
+NWIS,CO,surface_inland,Canal,1,1,14,3,14
+NWIS,TX,surface_inland,Stream,1,1,14,1,14
+STORET,AZ,unknown,Wetland Palustrine-Emergent,0,0,14,1,0
+STORET,CA,coastal_or_recreational,Seep,0,0,14,1,0
+NWIS,AZ,surface_inland,"Lake, Reservoir, Impoundment",1,0,13,4,13
+NWIS,CA,surface_inland,Stream,1,1,12,1,12
+NWIS,TX,spring,Spring,1,0,12,1,12
+STORET,CA,surface_inland,Pond-Stock,1,0,11,2,11
+STORET,CO,unknown,Land Flood Plain,0,0,11,1,0
+STORET,CO,unknown,Land Runoff,0,0,11,1,0
+NWIS,AZ,spring,Spring,1,0,9,6,9
+STORET,CO,surface_inland,Constructed Diversion Dam,1,0,9,3,9
+STORET,CO,surface_inland,Other-Surface Water,1,0,9,3,8
+NWIS,CA,surface_inland,"Lake, Reservoir, Impoundment",1,0,8,2,8
+NWIS,TX,surface_inland,"Lake, Reservoir, Impoundment",1,1,8,2,8
+STORET,CA,wastewater,Spigot / Faucet,0,0,8,1,0
+STORET,AZ,coastal_or_recreational,River/Stream Perennial,0,0,7,1,0
+STORET,AZ,wastewater,Waste Sewer,0,0,7,1,0
+STORET,CO,wastewater,Storm Sewer,0,0,7,7,0
+STORET,CA,groundwater,Facility Public Water Supply (PWS),0,0,6,2,0
+STORET,CO,wastewater,Waste Sewer,0,0,6,3,0
+STORET,TX,drinking_water,River/Stream,0,0,6,1,0
+NWIS,TX,surface_inland,"Lake, Reservoir, Impoundment",1,0,5,2,5
+STORET,AZ,surface_inland,Riverine Impoundment,1,0,5,3,5
+STORET,CA,surface_inland,Land Runoff,1,0,5,1,4
+NWIS,AZ,coastal_or_recreational,Stream,0,0,4,1,0
+STORET,CA,unknown,"Pipe, Unspecified Source",0,0,4,3,0
+STORET,CA,wastewater,Ocean,0,0,4,1,0
+STORET,AZ,groundwater,River/Stream,0,0,3,2,0
+STORET,AZ,surface_inland,Channelized Stream,1,0,3,1,3
+STORET,CA,surface_inland,Pond,1,0,3,2,3
+STORET,CO,surface_inland,Canal Drainage,1,1,3,1,0
+NWIS,AZ,unknown,Sinkhole,0,0,2,2,0
+NWIS,CA,coastal_or_recreational,Stream,0,0,2,1,0
+NWIS,TX,surface_inland,Canal,1,1,2,1,2
+STORET,AZ,groundwater,Spring,0,0,2,2,0
+STORET,CA,surface_inland,Canal Irrigation,1,1,2,2,2
+STORET,CA,surface_inland,Pond-Stormwater,1,0,2,2,2
+STORET,TX,surface_inland,Other-Surface Water,1,1,2,1,2
+NWIS,AZ,surface_inland,Ditch,1,1,1,1,1
+NWIS,AZ,wastewater,Outfall,0,0,1,1,0
+NWIS,AZ,wastewater,Wastewater-treatment plant,0,0,1,1,0
+STORET,AZ,surface_inland,River/Stream Ephemeral,1,0,1,1,1
+STORET,AZ,unknown,Seep,0,0,1,1,0
+STORET,CA,coastal_or_recreational,Land Runoff,0,0,1,1,0
+STORET,CA,groundwater,River/Stream,0,0,1,1,0
+STORET,CA,surface_inland,Wetland Palustrine Pond,1,0,1,1,1
+STORET,CA,wastewater,Storm Sewer,0,0,1,1,0
+STORET,CO,surface_inland,Canal Transport,1,1,1,1,0
+STORET,CO,surface_inland,River/Stream Intermittent,1,0,1,1,1
+STORET,CO,surface_inland,Spring,1,0,1,1,1
+STORET,CO,unknown,Land,0,0,1,1,0

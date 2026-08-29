@@ -1,0 +1,27 @@
+{
+  "url": "https://api.waterdata.usgs.gov/samples-data/results/count?mimeType=text%2Fcsv&activityMediaName=Water&stateFips=US%3A04&characteristic=Escherichia+coli&activityStartDateLower=2014-01-01&activityStartDateUpper=2014-12-31",
+  "headers": {
+    "Date": "Wed, 26 Aug 2026 19:46:22 GMT",
+    "Content-Type": "text/csv; charset=utf-8",
+    "Content-Length": "233",
+    "Connection": "close",
+    "Age": "1",
+    "Referrer-Policy": "origin-when-cross-origin",
+    "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload",
+    "Vary": "Accept-Encoding,Origin",
+    "Via": "1.1 f193acd25f2604e189bfbfaf539aaa06.cloudfront.net (CloudFront), https/1.1 api-umbrella (ApacheTrafficServer [cMsSf ])",
+    "X-Amz-Cf-Id": "DU6nMUWLlX84flYe-fp6Jfs48ZOKv2CiiRjWwnbBG0HyOU-aV0mz0w==",
+    "X-Amz-Cf-Pop": "HIO52-P1",
+    "X-Api-Umbrella-Request-Id": "d07udvh0pq7tqqf72gbg",
+    "X-Cache": "Miss from cloudfront",
+    "X-Content-Type-Options": "nosniff",
+    "X-Vcap-Request-Id": "d4f70940-96d5-4f82-5e40-124e98844ec4",
+    "X-Xss-Protection": "1; mode=block",
+    "X-Frame-Options": "SAMEORIGIN"
+  },
+  "header_columns": [
+    "recordCount",
+    "recordType",
+    "inputParameters"
+  ]
+}

@@ -1,0 +1,35 @@
+provider,query_state,analytical_method_id,analytical_method_context,analytical_method_name,unit_raw,n_results
+STORET,TX,,,,hours,17568
+STORET,TX,,,,,14138
+STORET,CO,,,,cfu/100mL,7394
+STORET,CA,,,,cfu/100mL,6431
+STORET,CO,,,,#/100mL,2627
+STORET,AZ,,,,cfu/100mL,1939
+STORET,AZ,,,,,1404
+STORET,AZ,,,,#/100mL,1366
+STORET,CA,,,,,236
+NWIS,CA,,,,,159
+NWIS,CA,BAC57,USDOI/USGS,"E coli, MI MF, in >100mL",,48
+STORET,AZ,,,,mg/L,41
+STORET,AZ,,,,#/100L,39
+NWIS,AZ,,,,cfu/100mL,32
+NWIS,CA,BAC18,USDOI/USGS,"E coli, MI MF method",,27
+STORET,CO,,,,,27
+NWIS,CA,BAC24,USDOI/USGS,"E coli, NA-MUG MF method, water",cfu/100mL,25
+NWIS,CA,,,,cfu/100mL,20
+NWIS,CO,,,,cfu/100mL,11
+NWIS,TX,,,,cfu/100mL,11
+NWIS,AZ,,,,,10
+STORET,CA,,,,#/100mL,10
+STORET,CA,,,,CFU,9
+STORET,CA,,,,mg/L,9
+STORET,TX,,,,cfu/100mL,8
+NWIS,CO,,,,,5
+STORET,AZ,,,,cfu/mL,4
+STORET,CO,,,,CFU,3
+NWIS,CA,BAC24,USDOI/USGS,"E coli, NA-MUG MF method, water",,2
+NWIS,CO,BAC18,USDOI/USGS,"E coli, MI MF method",cfu/100mL,2
+STORET,CA,,,,cfu/mL,2
+NWIS,CA,BAC18,USDOI/USGS,"E coli, MI MF method",cfu/100mL,1
+NWIS,TX,BAC18,USDOI/USGS,"E coli, MI MF method",cfu/100mL,1
+STORET,AZ,,,,cfs,1

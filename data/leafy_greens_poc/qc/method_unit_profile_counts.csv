@@ -1,0 +1,252 @@
+provider,query_state,method_family,enumeration_basis,unit_raw,result_detection_condition,label_detected,include_primary_detection,include_primary_quantitative,n_results
+STORET,CA,mpn_other,MPN,MPN/100mL,,1,0,0,136175
+STORET,TX,unknown,unknown,hours,,1,1,0,17455
+STORET,TX,unknown,unknown,,,1,1,0,14060
+STORET,AZ,mpn_other,MPN,MPN/100mL,,1,1,1,8908
+STORET,CO,unknown,CFU,cfu/100mL,,1,1,1,6130
+STORET,CA,unknown,CFU,cfu/100mL,,1,1,1,5436
+NWIS,CO,enzyme_substrate_mpn,MPN,MPN/100mL,,1,1,1,5234
+STORET,CA,mpn_other,MPN,MPN,,1,0,0,3799
+STORET,CA,mpn_other,MPN,MPN/100mL,,1,1,1,3190
+STORET,CO,mpn_other,MPN,MPN/100mL,,1,1,1,2992
+NWIS,CO,membrane_filtration_cfu,CFU,cfu/100mL,,1,1,1,2893
+NWIS,AZ,enzyme_substrate_mpn,MPN,MPN/100mL,,1,1,1,2113
+STORET,CO,unknown,count,#/100mL,,1,0,0,1873
+STORET,AZ,unknown,CFU,cfu/100mL,,1,1,1,1780
+STORET,AZ,mpn_other,MPN,MPN/100mL,,1,0,0,1674
+STORET,CA,mpn_other,MPN,MPN,,1,1,0,1650
+NWIS,TX,enzyme_substrate_mpn,MPN,MPN/100mL,,1,1,1,1441
+STORET,CA,mpn_other,unknown,MPN/100mL,Not Detected,0,0,0,1317
+STORET,TX,mpn_other,MPN,MPN,,1,1,0,1295
+NWIS,CA,enzyme_substrate_mpn,unknown,,,0,0,0,980
+STORET,TX,mpn_other,MPN,MPN/100mL,,1,0,0,938
+STORET,CA,mpn_other,MPN,MPN/100mL,,0,0,0,889
+STORET,AZ,unknown,count,#/100mL,,1,1,1,852
+NWIS,CO,membrane_filtration_cfu,unknown,,Not Detected,0,1,0,775
+STORET,CA,mpn_other,MPN,MPN/100mL,,,0,0,684
+STORET,CO,unknown,CFU,cfu/100mL,,1,0,0,662
+STORET,AZ,unknown,unknown,,Present Below Quantification Limit,1,1,0,635
+NWIS,CO,enzyme_substrate_mpn,MPN,MPN/100mL,,1,0,0,578
+STORET,AZ,unknown,unknown,,Present Below Quantification Limit,1,0,0,392
+STORET,CA,unknown,CFU,cfu/100mL,,0,1,1,380
+NWIS,AZ,membrane_filtration_cfu,CFU,cfu/100mL,,1,1,1,364
+STORET,CA,mpn_other,unknown,MPN/100mL,Present Below Quantification Limit,1,1,0,344
+STORET,CA,mpn_other,MPN,MPN/100mL,Present Above Quantification Limit,1,1,1,313
+NWIS,TX,enzyme_substrate_mpn,unknown,,Not Detected,0,0,0,275
+NWIS,CO,mpn_other,MPN,MPN/100mL,,1,1,1,266
+STORET,CA,unknown,CFU,cfu/100mL,,,0,1,256
+STORET,CA,unknown,CFU,cfu/100mL,,1,0,0,255
+STORET,CO,unknown,count,#/100mL,Present Above Quantification Limit,1,1,1,254
+STORET,AZ,unknown,count,#/100mL,,1,0,0,231
+STORET,CO,unknown,unknown,cfu/100mL,Not Detected,0,1,0,231
+NWIS,CA,unknown,unknown,,Not Detected,0,0,0,199
+STORET,AZ,unknown,unknown,,Present Above Quantification Limit,1,1,0,170
+STORET,CO,mpn_other,unknown,MPN/100mL,Not Detected,0,1,0,153
+NWIS,CA,enzyme_substrate_mpn,unknown,,Not Detected,0,0,0,147
+STORET,CO,unknown,count,#/100mL,,1,1,1,137
+NWIS,CO,enzyme_substrate_mpn,unknown,,Not Detected,0,0,0,133
+STORET,CO,unknown,unknown,cfu/100mL,Present Above Quantification Limit,1,1,0,130
+STORET,CA,mpn_other,unknown,MPN/100mL,Present Below Quantification Limit,1,0,0,129
+STORET,AZ,unknown,CFU,cfu/100mL,,1,0,0,123
+NWIS,TX,enzyme_substrate_mpn,MPN,MPN/100mL,,1,0,0,120
+STORET,AZ,mpn_other,unknown,MPN/100mL,Not Detected,0,0,0,119
+NWIS,CA,mpn_other,MPN,MPN/100mL,,1,0,0,115
+STORET,AZ,unknown,count,#/100mL,,0,0,0,113
+STORET,TX,unknown,unknown,hours,,1,0,0,113
+STORET,CA,mpn_other,unknown,MPN,Not Detected,0,0,0,97
+STORET,AZ,mpn_other,unknown,MPN/100mL,Not Detected,0,1,0,89
+STORET,CO,unknown,CFU,cfu/100mL,Present Above Quantification Limit,1,1,0,89
+NWIS,AZ,enzyme_substrate_mpn,unknown,,Not Detected,0,0,0,88
+STORET,CO,unknown,count,#/100mL,Not Detected,0,1,1,88
+NWIS,AZ,enzyme_substrate_mpn,unknown,,Present Above Quantification Limit,1,1,0,86
+STORET,CO,unknown,unknown,#/100mL,Not Detected,0,0,0,85
+STORET,TX,mpn_other,MPN,MPN/100mL,,1,1,1,83
+STORET,AZ,unknown,unknown,,Not Detected,0,1,0,74
+STORET,CA,mpn_other,unknown,MPN/100mL,Not Detected,0,1,0,74
+NWIS,AZ,enzyme_substrate_mpn,unknown,,Not Detected,0,1,0,69
+STORET,TX,unknown,unknown,,,1,0,0,69
+STORET,AZ,mpn_other,MPN,MPN/100mL,,0,1,1,66
+STORET,CA,unknown,unknown,,Not Detected,0,0,0,64
+STORET,CO,unknown,unknown,#/100mL,Present Above Quantification Limit,1,0,0,64
+NWIS,CO,enzyme_substrate_mpn,unknown,,Not Detected,0,1,0,63
+STORET,AZ,unknown,count,#/100mL,,0,1,1,63
+STORET,CA,unknown,unknown,,Not Detected,0,1,0,63
+STORET,CO,mpn_other,unknown,MPN/100mL,Present Above Quantification Limit,1,1,0,59
+STORET,CA,unknown,unknown,cfu/100mL,,0,0,0,56
+STORET,CA,unknown,unknown,,Present Below Quantification Limit,1,1,0,55
+STORET,CA,mpn_other,unknown,MPN/100mL,,0,1,0,54
+STORET,CA,mpn_other,unknown,MPN/100mL,Present Above Quantification Limit,1,0,0,54
+NWIS,CO,enzyme_substrate_mpn,unknown,,Present Above Quantification Limit,1,1,0,53
+STORET,AZ,mpn_other,MPN,MPN/100mL,,0,0,0,53
+STORET,AZ,unknown,unknown,#/100mL,Not Detected,0,0,0,52
+STORET,CO,unknown,unknown,cfu/100mL,Not Detected,0,0,0,51
+STORET,CO,unknown,unknown,cfu/100mL,Present Below Quantification Limit,1,1,0,50
+NWIS,AZ,enzyme_substrate_mpn,MPN,MPN/100mL,,1,0,0,49
+STORET,CA,mpn_other,unknown,MPN/100mL,Not Reported,,0,0,48
+STORET,AZ,unknown,unknown,,Not Reported,,0,0,47
+STORET,CO,unknown,count,#/100mL,Detected Not Quantified,1,1,1,47
+NWIS,CA,membrane_filtration_cfu,CFU,cfu/100mL,,1,1,1,46
+NWIS,CO,enzyme_substrate_mpn,unknown,,Present Above Quantification Limit,1,0,0,45
+STORET,CO,mpn_other,MPN,MPN/100mL,,0,1,1,42
+STORET,CA,mpn_other,unknown,MPN/100mL,,0,0,0,39
+STORET,CA,mpn_other,MPN,MPN/100mL,Present Below Quantification Limit,1,1,1,37
+STORET,CA,mpn_other,unknown,MPN/100mL,Present Above Quantification Limit,1,1,0,37
+STORET,CA,unknown,unknown,,Present Below Quantification Limit,1,0,0,37
+STORET,CO,unknown,count,#/100mL,,0,0,0,37
+STORET,AZ,unknown,unknown,,Not Detected,0,0,0,36
+STORET,TX,mpn_other,unknown,MPN/100mL,Present Above Quantification Limit,1,0,0,35
+NWIS,TX,mpn_other,MPN,MPN/100mL,,1,1,1,34
+STORET,AZ,unknown,unknown,#/100mL,Not Detected,0,1,0,33
+STORET,CA,mpn_other,MPN,MPN,,0,1,0,33
+NWIS,AZ,unknown,CFU,cfu/100mL,,1,1,1,31
+STORET,TX,mpn_other,MPN,MPN,,0,1,0,30
+STORET,CA,mpn_other,unknown,MPN/100mL,,,0,0,29
+NWIS,AZ,membrane_filtration_cfu,unknown,,Not Detected,0,1,0,27
+NWIS,TX,enzyme_substrate_mpn,unknown,,Present Above Quantification Limit,1,1,0,27
+STORET,AZ,unknown,unknown,,,0,0,0,27
+STORET,CA,mpn_other,MPN,MPN/100mL,,0,1,1,27
+NWIS,CA,unknown,CFU,cfu/100mL,,1,0,0,23
+NWIS,CA,unknown,CFU,cfu/100mL,,1,1,1,23
+STORET,AZ,unknown,count,#/100L,,0,1,0,22
+STORET,CO,unknown,unknown,cfu/100mL,,,0,0,22
+NWIS,CA,unknown,unknown,,,0,0,0,21
+STORET,AZ,unknown,count,#/100mL,,1,1,0,21
+NWIS,CA,enzyme_substrate_mpn,unknown,,,0,1,0,20
+STORET,CO,unknown,count,#/100mL,,0,1,1,19
+STORET,CO,unknown,count,#/100mL,Present Above Quantification Limit,1,0,0,19
+STORET,CO,unknown,unknown,,Not Detected,0,0,0,19
+STORET,TX,mpn_other,unknown,MPN/100mL,,,0,0,19
+STORET,AZ,unknown,unknown,cfu/100mL,Not Detected,0,0,0,18
+STORET,AZ,unknown,unknown,,Present Above Quantification Limit,1,0,0,17
+STORET,CA,mpn_other,MPN,MPN/100mL,Not Detected,0,0,0,17
+NWIS,CA,enzyme_substrate_mpn,unknown,,,1,0,0,16
+NWIS,CA,unknown,unknown,,Not Detected,0,1,0,16
+NWIS,TX,enzyme_substrate_mpn,unknown,,Not Detected,0,1,0,16
+STORET,AZ,mpn_other,MPN,MPN,,1,1,0,16
+STORET,CO,mpn_other,unknown,MPN/100mL,,,0,0,16
+STORET,AZ,mpn_other,unknown,MPN/100mL,,,0,0,14
+STORET,AZ,unknown,unknown,mg/L,Present Below Quantification Limit,1,0,0,14
+STORET,AZ,unknown,unknown,mg/L,Present Below Quantification Limit,1,1,0,14
+STORET,CA,unknown,CFU,cfu/100mL,,0,0,0,13
+NWIS,CA,membrane_filtration_cfu,unknown,,Not Detected,0,1,0,12
+STORET,AZ,mpn_other,unknown,MPN,Below Detection Limit,0,0,0,12
+NWIS,CO,unknown,CFU,cfu/100mL,,1,1,1,11
+NWIS,AZ,unknown,unknown,,Not Detected,0,1,0,10
+NWIS,CA,membrane_filtration_cfu,unknown,,Not Detected,0,0,0,10
+STORET,AZ,unknown,unknown,cfu/100mL,Not Detected,0,1,0,10
+STORET,CA,mpn_other,MPN,MPN/100mL,,1,1,0,10
+STORET,CA,mpn_other,MPN,MPN/100mL,Present Above Quantification Limit,1,1,0,10
+NWIS,TX,unknown,CFU,cfu/100mL,,0,0,0,9
+STORET,AZ,unknown,count,#/100L,,1,1,0,9
+STORET,CA,mpn_other,unknown,MPN/100mL,,1,1,0,9
+STORET,CA,unknown,CFU,cfu/100mL,,,0,0,9
+STORET,CA,unknown,unknown,cfu/100mL,Present Below Quantification Limit,1,0,0,9
+NWIS,CA,membrane_filtration_cfu,CFU,cfu/100mL,,1,0,0,8
+NWIS,TX,enzyme_substrate_mpn,unknown,,Present Above Quantification Limit,1,0,0,8
+STORET,CA,mpn_other,MPN,MPN/100mL,Present Below Quantification Limit,1,0,0,8
+STORET,CO,unknown,CFU,cfu/100mL,,0,1,1,8
+STORET,AZ,mpn_other,unknown,MPN,Present Below Quantification Limit,1,0,0,7
+STORET,AZ,unknown,CFU,cfu/100mL,,0,1,1,7
+STORET,CA,unknown,unknown,cfu/100mL,Present Below Quantification Limit,1,1,0,7
+NWIS,AZ,enzyme_substrate_mpn,unknown,,Present Above Quantification Limit,1,0,0,6
+NWIS,AZ,membrane_filtration_cfu,unknown,,Not Detected,0,0,0,6
+NWIS,CA,enzyme_substrate_mpn,MPN,MPN/100mL,,1,1,1,6
+NWIS,CO,membrane_filtration_cfu,CFU,cfu/100mL,,1,0,0,6
+STORET,AZ,mpn_other,unknown,MPN/100mL,Present Above Quantification Limit,1,1,0,6
+STORET,AZ,unknown,unknown,mg/L,,1,1,1,6
+STORET,CA,mpn_other,unknown,MPN/100mL,,1,0,0,6
+STORET,CA,unknown,CFU,CFU,,1,1,0,6
+STORET,CA,unknown,count,#/100mL,,1,0,0,6
+STORET,CA,unknown,unknown,mg/L,,1,1,1,6
+STORET,TX,unknown,CFU,cfu/100mL,,1,1,1,6
+STORET,TX,unknown,unknown,,Not Reported,,0,0,6
+NWIS,CA,enzyme_substrate_mpn,MPN,MPN/100mL,,1,0,0,5
+STORET,AZ,mpn_other,MPN,MPN/100mL,,1,1,0,5
+STORET,AZ,mpn_other,unknown,MPN,Below Detection Limit,0,1,0,5
+STORET,AZ,mpn_other,unknown,MPN/100mL,Detected Not Quantified,0,0,0,5
+STORET,AZ,mpn_other,unknown,MPN/100mL,Detected Not Quantified,1,1,0,5
+STORET,AZ,unknown,count,#/100L,,0,0,0,5
+STORET,CA,unknown,unknown,,Present Above Quantification Limit,1,1,0,5
+STORET,CA,unknown,unknown,cfu/100mL,Not Detected,0,1,0,5
+STORET,CO,unknown,CFU,cfu/100mL,,0,0,0,5
+STORET,CO,unknown,unknown,cfu/100mL,Not Reported,,0,0,5
+STORET,TX,mpn_other,unknown,MPN/100mL,Present Below Quantification Limit,1,1,0,5
+NWIS,CO,membrane_filtration_cfu,unknown,,Present Above Quantification Limit,1,1,0,4
+NWIS,TX,mpn_other,MPN,MPN/100mL,,1,0,0,4
+STORET,AZ,mpn_other,MPN,MPN/100mL,,,0,1,4
+STORET,AZ,mpn_other,unknown,MPN,Present Below Quantification Limit,1,1,0,4
+STORET,AZ,mpn_other,unknown,MPN/100mL,Detected Not Quantified,1,0,0,4
+STORET,AZ,unknown,CFU,cfu/mL,,1,1,1,4
+STORET,AZ,unknown,unknown,mg/L,,1,0,0,4
+STORET,CA,unknown,count,#/100mL,,1,1,1,4
+STORET,CA,unknown,unknown,,Detected Not Quantified,1,1,0,4
+STORET,CO,unknown,unknown,#/100mL,Present Above Quantification Limit,0,0,0,4
+STORET,TX,mpn_other,unknown,MPN,Not Reported,,0,0,4
+NWIS,AZ,membrane_filtration_cfu,CFU,cfu/100mL,,1,0,0,3
+NWIS,CO,unknown,unknown,,Present Above Quantification Limit,1,1,0,3
+STORET,AZ,mpn_other,MPN,MPN/100mL,,,0,0,3
+STORET,AZ,mpn_other,MPN,MPN/100mL,Not Detected,0,0,0,3
+STORET,AZ,mpn_other,unknown,MPN/100mL,Not Reported,,0,0,3
+STORET,AZ,unknown,unknown,,,1,0,0,3
+STORET,AZ,unknown,unknown,#/100L,,,0,0,3
+STORET,CA,unknown,unknown,,,1,1,0,3
+STORET,CA,unknown,unknown,CFU,Present Below Quantification Limit,1,1,0,3
+STORET,CA,unknown,unknown,cfu/100mL,Not Detected,0,0,0,3
+STORET,CA,unknown,unknown,mg/L,Not Detected,0,1,0,3
+STORET,CO,mpn_other,MPN,MPN/100mL,,1,0,0,3
+STORET,CO,mpn_other,unknown,MPN/100mL,Not Detected,0,0,0,3
+STORET,CO,unknown,CFU,CFU,,1,1,0,3
+STORET,CO,unknown,CFU,cfu/100mL,Present Below Quantification Limit,1,0,0,3
+STORET,CO,unknown,unknown,cfu/100mL,Present Above Quantification Limit,1,0,0,3
+STORET,TX,mpn_other,MPN,MPN,Not Reported,0,1,0,3
+NWIS,CA,enzyme_substrate_mpn,unknown,,Detected Not Quantified,1,0,0,2
+NWIS,CA,enzyme_substrate_mpn,unknown,,Not Detected,0,1,0,2
+NWIS,CO,unknown,CFU,cfu/100mL,,0,0,0,2
+NWIS,CO,unknown,unknown,,Not Detected,0,1,0,2
+NWIS,TX,unknown,CFU,cfu/100mL,,1,1,1,2
+STORET,AZ,mpn_other,MPN,MPN/100mL,Not Detected,0,1,1,2
+STORET,AZ,mpn_other,unknown,MPN/100mL,Present Below Quantification Limit,1,1,0,2
+STORET,AZ,unknown,unknown,,Detected Not Quantified,1,0,0,2
+STORET,AZ,unknown,unknown,mg/L,Present Above Quantification Limit,1,1,0,2
+STORET,CA,mpn_other,MPN,MPN/100mL,Not Detected,0,1,1,2
+STORET,CA,unknown,unknown,,Present Above Quantification Limit,1,0,0,2
+STORET,CA,unknown,unknown,cfu/100mL,,1,0,0,2
+STORET,CO,mpn_other,MPN,MPN/100mL,,0,0,0,2
+STORET,CO,unknown,unknown,,Below Method Detection Limit,,0,0,2
+STORET,CO,unknown,unknown,,Present Below Quantification Limit,0,0,0,2
+STORET,TX,mpn_other,unknown,MPN/100mL,Present Below Quantification Limit,1,0,0,2
+STORET,TX,unknown,CFU,cfu/100mL,,1,0,0,2
+NWIS,AZ,unknown,CFU,cfu/100mL,,1,0,0,1
+NWIS,CA,enzyme_substrate_mpn,unknown,,,1,1,0,1
+NWIS,CA,mpn_other,MPN,MPN/100mL,,1,1,1,1
+NWIS,CO,enzyme_substrate_mpn,MPN,MPN/100mL,,0,1,1,1
+NWIS,CO,membrane_filtration_cfu,unknown,,Not Detected,0,0,0,1
+NWIS,TX,enzyme_substrate_mpn,MPN,MPN/L,,1,0,0,1
+NWIS,TX,unknown,CFU,cfu/100mL,,1,0,0,1
+STORET,AZ,mpn_other,unknown,MPN/100mL,Present Below Quantification Limit,1,0,0,1
+STORET,AZ,unknown,CFU,cfu/100mL,,0,0,0,1
+STORET,AZ,unknown,unknown,,Detected Not Quantified,1,1,0,1
+STORET,AZ,unknown,unknown,#/100mL,,,0,0,1
+STORET,AZ,unknown,unknown,cfs,,1,1,0,1
+STORET,AZ,unknown,unknown,mg/L,Present Above Quantification Limit,1,0,0,1
+STORET,CA,mpn_other,MPN,MPN,,0,0,0,1
+STORET,CA,mpn_other,MPN,MPN/100mL,Present Above Quantification Limit,1,0,0,1
+STORET,CA,mpn_other,MPN,MPN/100mL,Present Below Quantification Limit,1,1,0,1
+STORET,CA,unknown,unknown,,,0,0,0,1
+STORET,CA,unknown,unknown,,Detected Not Quantified,1,0,0,1
+STORET,CA,unknown,unknown,,Not Reported,,0,0,1
+STORET,CA,unknown,unknown,cfu/mL,,0,0,0,1
+STORET,CA,unknown,unknown,cfu/mL,,0,1,0,1
+STORET,CO,unknown,CFU,cfu/100mL,Present Above Quantification Limit,1,0,0,1
+STORET,CO,unknown,CFU,cfu/100mL,Present Above Quantification Limit,1,1,1,1
+STORET,CO,unknown,CFU,cfu/100mL,Present Below Quantification Limit,1,1,1,1
+STORET,CO,unknown,unknown,,,0,0,0,1
+STORET,CO,unknown,unknown,,Not Detected,0,1,0,1
+STORET,CO,unknown,unknown,,Present Above Quantification Limit,1,1,0,1
+STORET,CO,unknown,unknown,,Present Below Quantification Limit,1,0,0,1
+STORET,CO,unknown,unknown,cfu/100mL,,0,1,0,1
+STORET,CO,unknown,unknown,cfu/100mL,,1,1,0,1
+STORET,TX,mpn_other,unknown,MPN/100mL,Not Reported,,0,0,1
+STORET,TX,unknown,unknown,,Present Above Quantification Limit,1,1,0,1
+STORET,TX,unknown,unknown,,Present Below Quantification Limit,0,0,0,1
+STORET,TX,unknown,unknown,,Present Below Quantification Limit,1,0,0,1

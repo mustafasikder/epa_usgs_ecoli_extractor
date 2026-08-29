@@ -1,0 +1,27 @@
+{
+  "counts": {
+    "excluded_no_primary_label": 141245,
+    "input_rows": 205663,
+    "output_rows": 64418
+  },
+  "filters": {
+    "agricultural_candidates_only": false,
+    "end_date": null,
+    "minimum_primary_results": 1,
+    "start_date": null,
+    "states": []
+  },
+  "input": "C:\\Users\\Abu.Sikder\\OneDrive - FDA\\data_move_june_2025\\FDA\\contamination_prediction_geospatial\\epa_usgs_ecoli_extractor_v1.1.1\\epa_usgs_ecoli_extractor\\data\\leafy_greens_poc\\clean\\ecoli_site_day_labels.csv",
+  "interpretation": "Rows are observed monitoring-site days with conservative reported detection/nondetection labels. They are not crop samples, irrigation-use confirmations, or labels for unsampled locations.",
+  "output": "C:\\Users\\Abu.Sikder\\OneDrive - FDA\\data_move_june_2025\\FDA\\contamination_prediction_geospatial\\epa_usgs_ecoli_extractor_v1.1.1\\epa_usgs_ecoli_extractor\\data\\leafy_greens_poc\\clean\\ecoli_site_day_ml.csv",
+  "output_rows_by_state": {
+    "AZ": 13681,
+    "CA": 10931,
+    "CO": 19343,
+    "TX": 20463
+  },
+  "output_target_counts": {
+    "0_nondetected": 2434,
+    "1_detected": 61984
+  }
+}

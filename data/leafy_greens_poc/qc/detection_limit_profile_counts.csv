@@ -1,0 +1,103 @@
+provider,query_state,detection_limit_type,detection_limit_unit,detection_limit_normalization_status,n_detection_limits,n_results
+STORET,CA,,,missing_value_or_unit,0,143319
+STORET,TX,,,missing_value_or_unit,0,31765
+STORET,AZ,,,missing_value_or_unit,0,10676
+NWIS,CO,,,missing_value_or_unit,0,8991
+STORET,CO,Method Detection Level,cfu/100mL,converted_or_already_per_100ml,1,5870
+STORET,CA,Method Detection Level,MPN/100mL,converted_or_already_per_100ml,1,5338
+STORET,CO,,,missing_value_or_unit,0,2859
+NWIS,AZ,,,missing_value_or_unit,0,2553
+STORET,AZ,Laboratory Reporting Level,,incompatible_or_unrecognized_unit,1,2354
+STORET,CO,Upper Quantitation Limit,MPN/100mL,converted_or_already_per_100ml,1,2212
+STORET,CA,Lower Quantitation Limit,MPN/100mL,converted_or_already_per_100ml,1,2194
+STORET,CA,Upper Quantitation Limit,MPN/100mL,converted_or_already_per_100ml,1,2040
+NWIS,TX,,,missing_value_or_unit,0,1567
+STORET,TX,Water Quality Standard or Criteria,MPN,incompatible_or_unrecognized_unit,1,1332
+STORET,CO,Method Detection Level,#/100mL,converted_or_already_per_100ml,1,1280
+NWIS,CA,,,missing_value_or_unit,0,1265
+STORET,AZ,Laboratory Reporting Level,MPN/100mL,converted_or_already_per_100ml,1,799
+NWIS,CO,Censoring Level,cfu/100mL,converted_or_already_per_100ml,1,780
+STORET,TX,Lower Quantitation Limit,MPN/100mL,converted_or_already_per_100ml,1,696
+STORET,CA,Instrument Detection Level,MPN/100mL,converted_or_already_per_100ml,1,612
+STORET,AZ,Lower Quantitation Limit,cfu/100mL,converted_or_already_per_100ml,1,432
+STORET,CA,Lower Quantitation Limit,cfu/100mL,converted_or_already_per_100ml,1,348
+STORET,AZ,Water Quality Standard or Criteria,#/100mL,converted_or_already_per_100ml,1,334
+STORET,CA,Detection Limit,MPN/100mL,converted_or_already_per_100ml,1,327
+STORET,CA,Practical Quantitation Limit,MPN/100mL,converted_or_already_per_100ml,1,324
+STORET,CO,Upper Reporting Limit,cfu/100mL,converted_or_already_per_100ml,1,322
+NWIS,TX,Censoring Level,MPN/100mL,converted_or_already_per_100ml,1,317
+STORET,AZ,Method Detection Level,MPN/100mL,converted_or_already_per_100ml,1,316
+NWIS,CO,Censoring Level,MPN/100mL,converted_or_already_per_100ml,1,299
+STORET,TX,Upper Quantitation Limit,MPN/100mL,converted_or_already_per_100ml,1,283
+STORET,CA,Laboratory Reporting Level,cfu/100mL,converted_or_already_per_100ml,1,265
+NWIS,AZ,Censoring Level,MPN/100mL,converted_or_already_per_100ml,1,249
+NWIS,CA,Censoring Level,MPN/100mL,converted_or_already_per_100ml,1,222
+STORET,AZ,Method Detection Level,#/100mL,converted_or_already_per_100ml,1,209
+STORET,CA,Method Detection Level,MPN,incompatible_or_unrecognized_unit,1,199
+STORET,CO,Upper Quantitation Limit,cfu/100mL,converted_or_already_per_100ml,1,197
+STORET,CA,Lower Reporting Limit,MPN/100mL,converted_or_already_per_100ml,1,194
+STORET,AZ,Lower Quantitation Limit,MPN/100mL,converted_or_already_per_100ml,1,188
+STORET,CA,Lower limit of detection,MPN/100mL,converted_or_already_per_100ml,1,180
+STORET,CO,Lower Reporting Limit,cfu/100mL,converted_or_already_per_100ml,1,169
+STORET,CO,Upper Quantitation Limit,#/100mL,converted_or_already_per_100ml,1,168
+STORET,AZ,Lower Reporting Limit,MPN/100mL,converted_or_already_per_100ml,1,127
+STORET,CA,Laboratory Reporting Level,MPN/100mL,converted_or_already_per_100ml,1,127
+STORET,CA,Water Quality Standard or Criteria,MPN/100mL,converted_or_already_per_100ml,1,127
+STORET,CO,Method Detection Level,MPN/100mL,converted_or_already_per_100ml,1,121
+NWIS,CA,Censoring Level,cfu/100mL,converted_or_already_per_100ml,1,67
+STORET,AZ,Laboratory Reporting Level,cfu/100mL,converted_or_already_per_100ml,1,67
+STORET,AZ,Method Detection Level,cfu/100mL,converted_or_already_per_100ml,1,66
+STORET,CO,Lower Reporting Limit,#/100mL,converted_or_already_per_100ml,1,66
+STORET,CA,Estimated Detection Level,MPN/100mL,converted_or_already_per_100ml,1,65
+STORET,CA,Method Detection Level,cfu/100mL,converted_or_already_per_100ml,1,55
+NWIS,CA,,,missing_value,1,51
+NWIS,CA,Lower Reporting Limit,cfu/100mL,converted_or_already_per_100ml,2,48
+STORET,TX,Lower Reporting Limit,MPN/100mL,converted_or_already_per_100ml,1,48
+NWIS,TX,Lower Reporting Limit,MPN/100mL,converted_or_already_per_100ml,1,45
+NWIS,AZ,Censoring Level,cfu/100mL,converted_or_already_per_100ml,1,43
+STORET,AZ,Lower Reporting Limit,mg/L,converted_from_per_liter,1,39
+STORET,AZ,Reporting limit,MPN/100mL,converted_or_already_per_100ml,1,34
+STORET,AZ,Method Detection Level,,incompatible_or_unrecognized_unit,1,31
+STORET,CO,Lower Reporting Limit,MPN/100mL,converted_or_already_per_100ml,1,30
+STORET,AZ,Lower Quantitation Limit,mg/L,converted_from_per_liter,1,28
+STORET,AZ,Method Detection Level,MPN,incompatible_or_unrecognized_unit,1,24
+STORET,AZ,Method Detection Level,MPN/100mL,missing_value,1,24
+STORET,CA,Estimated Quantitation Limit,cfu/100mL,converted_or_already_per_100ml,1,18
+STORET,CO,Instrument Detection Level,cfu/100mL,converted_or_already_per_100ml,1,16
+STORET,AZ,Laboratory Reporting Level,mg/L,converted_from_per_liter,1,12
+STORET,AZ,Lower Quantitation Limit,MPN,incompatible_or_unrecognized_unit,1,12
+STORET,AZ,Practical Quantitation Limit,MPN/100mL,converted_or_already_per_100ml,1,12
+STORET,CA,Instrument Detection Level,CFU,incompatible_or_unrecognized_unit,1,9
+NWIS,TX,Lower Reporting Limit,MPN/100mL,converted_or_already_per_100ml,2,8
+STORET,AZ,Upper Quantitation Limit,MPN/100mL,converted_or_already_per_100ml,1,7
+NWIS,AZ,Lower Reporting Limit,MPN/100mL,converted_or_already_per_100ml,1,6
+STORET,CA,Lower Reporting Limit,MPN/100g,incompatible_or_unrecognized_unit,1,6
+STORET,CO,Lower Quantitation Limit,cfu/100mL,converted_or_already_per_100ml,1,6
+STORET,CA,Estimated Detection Level,cfu/100mL,converted_or_already_per_100ml,1,5
+STORET,CA,Method Detection Level,#/100mL,converted_or_already_per_100ml,1,5
+STORET,CA,Upper Reporting Limit,MPN/100g,incompatible_or_unrecognized_unit,1,5
+STORET,CA,Lower Reporting Limit,mg/L,converted_from_per_liter,1,4
+STORET,CA,Method Detection Level,MPN,missing_value,1,4
+STORET,AZ,Drinking Water Maximum,MPN/100mL,converted_or_already_per_100ml,1,3
+STORET,AZ,Upper Quantitation Limit,mg/L,converted_from_per_liter,1,3
+STORET,CO,Method Detection Level,,missing_value,1,3
+STORET,TX,Method Detection Level,MPN/100mL,converted_or_already_per_100ml,1,3
+NWIS,AZ,Laboratory Reporting Level,cfu/100mL,converted_or_already_per_100ml,1,2
+STORET,AZ,Detection Limit,MPN/100mL,converted_or_already_per_100ml,1,2
+STORET,AZ,Laboratory Reporting Level,cfu/mL,converted_from_per_ml,1,2
+STORET,CA,Laboratory Reporting Level,,incompatible_or_unrecognized_unit,1,2
+STORET,CA,Method Detection Level,cfu/100mL,missing_value,1,2
+STORET,CA,Method Detection Level,cfu/mL,converted_from_per_ml,1,2
+NWIS,TX,Censoring Level,MPN/L,converted_from_per_liter,1,1
+STORET,AZ,Laboratory Reporting Level,#/100mL,converted_or_already_per_100ml,1,1
+STORET,AZ,Method Detection Level,cfu/100mL,missing_value,1,1
+STORET,AZ,Method Detection Level,mg/L,converted_from_per_liter,1,1
+STORET,CA,Instrument Detection Level,,incompatible_or_unrecognized_unit,1,1
+STORET,CA,Minimum Reporting Level,MPN/100mL,converted_or_already_per_100ml,1,1
+STORET,CA,Practical Quantitation Limit,MPN,incompatible_or_unrecognized_unit,1,1
+STORET,CA,Practical Quantitation Limit,cfu/100mL,converted_or_already_per_100ml,1,1
+STORET,CA,Upper Reporting Limit,MPN/100mL,converted_or_already_per_100ml,1,1
+STORET,CO,Method Detection Level,MPN,incompatible_or_unrecognized_unit,1,1
+STORET,CO,Upper Reporting Limit,MPN/100mL,converted_or_already_per_100ml,1,1
+STORET,TX,Lower Reporting Limit,cfu/100mL,converted_or_already_per_100ml,1,1
+STORET,TX,Upper Reporting Limit,cfu/100mL,converted_or_already_per_100ml,1,1
